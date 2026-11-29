@@ -4,8 +4,8 @@
 
 [English](README_EN.md) | 中文
 
-![License](https://img.shields.io/github/license/windy-0-0/dsh-usage-guard?style=flat-square)
-![Release](https://img.shields.io/github/v/release/windy-0-0/dsh-usage-guard?style=flat-square)
+![License](https://img.shields.io/github/license/Mizar-Silexeth/dsh-usage-guard?style=flat-square)
+![Release](https://img.shields.io/github/v/release/Mizar-Silexeth/dsh-usage-guard?style=flat-square)
 
 ## 为什么需要它
 
