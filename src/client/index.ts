@@ -1,6 +1,6 @@
 /**
  * dsh-usage-guard — client half.
- * 展示点：输入框上方守卫状态行（conversation.input.dock）：
+ * 展示点：仅设置页；输入框上方状态行已从注册源移除。
  *   🟢 正常（余额 / 本机累计 / 对账时间）
  *   🔴 疑似非本机消耗（官方用量明显多于本地账本）——提示去平台吊销/轮换密钥
  * 数据来自 host API /dsh-usage-guard/api/status（30 秒轮询）。
@@ -209,9 +209,6 @@ function SettingsPage(): React.ReactElement {
 }
 
 export function apply(ctx: any): void {
-  ctx.effect(() => ctx.slots.inject('conversation.input.dock', () =>
-    ctx.slots.register({ name: "conversation.input.dock", id: "dsh-usage-guard", order: 38, label: () => "用量守卫" }, GuardBadge),
-  ), 'dsh-usage-guard: status line')
   ctx.effect(() => ctx.slots.inject('settings.section', () =>
     ctx.slots.register({ name: "settings.section", id: "usage-guard", order: 90, label: () => "用量守卫" }, SettingsPage),
   ), 'dsh-usage-guard: settings page')
