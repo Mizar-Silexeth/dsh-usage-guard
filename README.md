@@ -50,7 +50,8 @@ API Key 被盗刷的真实案例越来越多：key 泄露后，攻击者**绕过
 ## 安装
 
 ```bash
-npm install dsh-usage-guard
+# 官方安装路径（npm 上的同名包不是本项目，请勿用它安装）
+dsh plugin --profile web add github:Mizar-Silexeth/dsh-usage-guard
 # 加入 profile bundles 重启；或 dsh-super-injector 热装配（dev_inject_plugin）
 ```
 
