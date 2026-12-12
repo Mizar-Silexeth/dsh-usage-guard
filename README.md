@@ -44,7 +44,7 @@ API Key 被盗刷的真实案例越来越多：key 泄露后，攻击者**绕过
 
 1. **换新 key**（旧 key 视作已泄露）；
 2. 在 DeepSeek 平台设置**额度上限/告警**；
-3. 本机凭据保护（dsh-safety 已保护 credentials 文件）——见你的加固清单；
+3. 本机凭据保护（local-guard 已保护 credentials 文件）——见你的加固清单；
 4. 开着 dsh-usage-guard：万一再次泄露，**15 分钟内**你就会看到红色告警，而不是月底才发现。
 
 ## 安装
@@ -52,7 +52,7 @@ API Key 被盗刷的真实案例越来越多：key 泄露后，攻击者**绕过
 ```bash
 # 官方安装路径（npm 上的同名包不是本项目，请勿用它安装）
 dsh plugin --profile web add github:Mizar-Silexeth/dsh-usage-guard
-# 加入 profile bundles 重启；或 dsh-super-injector 热装配（dev_inject_plugin）
+# 加入 profile bundles 重启；或 plugin-injector 热装配（inject-plugin）
 ```
 
 ### 配置凭据（对账数据源）
